@@ -1,0 +1,23 @@
+Run summary
+
+Messages received          20
+  Rejected (AE)            1
+  Duplicates ignored       1
+  Census updates (ADT)     6
+  Results with no alert    1
+Alerts sent                9
+  critical                 1
+  urgent                   6
+  normal                   2
+Escalations                4
+Alerts accepted            7
+  Median time to accept    70 seconds
+Alerts with no response    1
+Exceptions for review      7
+  Coverage gap             1
+  Duplicate                1
+  Location corrected       1
+  No response              1
+  Patient discharged       1
+  Rejected                 1
+  Unknown patient          1

@@ -1,0 +1,10 @@
+time,message_id,badge,note
+2026-12-14 08:01:10,MSG0005,B101,Megan accepts the critical potassium
+2026-12-14 08:23:30,MSG0008,B150,Tom (charge nurse) accepts the troponin after it escalated
+2026-12-14 08:24:00,MSG0008,B101,Megan taps accept too late (already accepted)
+2026-12-14 09:46:00,MSG0011,B202,Aisha accepts the potassium on 5E
+2026-12-14 10:00:20,MSG0012,B900,Code team physician accepts the Code Blue
+2026-12-14 10:31:00,MSG0013,B150,Tom (charge nurse) accepts the potassium for the uncovered bed
+2026-12-14 12:01:00,MSG0018,B202,Aisha taps accept on an alert she was never sent
+2026-12-14 12:04:45,MSG0018,B190,Linda (unit manager) accepts the lactate
+2026-12-14 12:32:00,MSG0019,B101,Megan answers the patient call

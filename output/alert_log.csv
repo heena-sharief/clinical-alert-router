@@ -1,0 +1,27 @@
+time,alert_id,message_id,rule,priority,location,role,name,badge,event,detail
+2026-12-14 08:00:00,A001,MSG0005,R1,urgent,4W-12,primary_nurse,Megan Walsh RN,B101,SENT,URGENT 4W-12 Critical lab: K 6.8 mmol/L (HH)
+2026-12-14 08:01:10,A001,MSG0005,R1,urgent,4W-12,,Megan Walsh RN,B101,ACCEPTED,Accepted 70 seconds after first sent
+2026-12-14 08:15:00,A002,MSG0007,R2,normal,5E-03,primary_nurse,Kevin Tran RN,B201,SENT,NORMAL 5E-03 Abnormal lab: GLU 182 mg/dL (H)
+2026-12-14 08:20:00,A003,MSG0008,R1,urgent,4W-14,primary_nurse,Megan Walsh RN,B101,SENT,URGENT 4W-14 Critical lab: TROP 0.90 ng/mL (HH)
+2026-12-14 08:22:00,A003,MSG0008,R1,urgent,4W-14,charge_nurse,Tom Becker RN,B150,ESCALATED (level 1),URGENT 4W-14 Critical lab: TROP 0.90 ng/mL (HH)
+2026-12-14 08:23:30,A003,MSG0008,R1,urgent,4W-14,,Tom Becker RN,B150,ACCEPTED,Accepted 210 seconds after first sent
+2026-12-14 08:24:00,A003,MSG0008,R1,urgent,4W-14,,,B101,RESPONSE IGNORED,Alert was already closed
+2026-12-14 09:00:00,A004,MSG0009,R3,urgent,5E-03,primary_nurse,Kevin Tran RN,B201,SENT,URGENT 5E-03 Low SpO2: SPO2 84 % (L)
+2026-12-14 09:01:00,A004,MSG0009,R3,urgent,5E-03,charge_nurse,Brian Kowalski RN,B250,ESCALATED (level 1),URGENT 5E-03 Low SpO2: SPO2 84 % (L)
+2026-12-14 09:02:00,A004,MSG0009,R3,urgent,5E-03,,,,NO RESPONSE,Nobody accepted and the escalation list is used up
+2026-12-14 09:45:00,A005,MSG0011,R1,urgent,5E-07,primary_nurse,Aisha Rahman RN,B202,SENT,URGENT 5E-07 Critical lab: K 2.9 mmol/L (LL)
+2026-12-14 09:46:00,A005,MSG0011,R1,urgent,5E-07,,Aisha Rahman RN,B202,ACCEPTED,Accepted 60 seconds after first sent
+2026-12-14 10:00:00,A006,MSG0012,R4,critical,4W-12,code_team,Code Team Physician,B900,SENT,CRITICAL 4W-12 Code Blue
+2026-12-14 10:00:00,A006,MSG0012,R4,critical,4W-12,code_team,Respiratory Therapy,B901,SENT,CRITICAL 4W-12 Code Blue
+2026-12-14 10:00:00,A006,MSG0012,R4,critical,4W-12,code_team,Code Team Pharmacist,B902,SENT,CRITICAL 4W-12 Code Blue
+2026-12-14 10:00:00,A006,MSG0012,R4,critical,4W-12,charge_nurse,Tom Becker RN,B150,SENT,CRITICAL 4W-12 Code Blue
+2026-12-14 10:00:20,A006,MSG0012,R4,critical,4W-12,,Code Team Physician,B900,ACCEPTED,Accepted 20 seconds after first sent
+2026-12-14 10:30:00,A007,MSG0013,R1,urgent,4W-15,charge_nurse,Tom Becker RN,B150,SENT,URGENT 4W-15 Critical lab: K 6.5 mmol/L (HH)
+2026-12-14 10:31:00,A007,MSG0013,R1,urgent,4W-15,,Tom Becker RN,B150,ACCEPTED,Accepted 60 seconds after first sent
+2026-12-14 12:00:00,A008,MSG0018,R1,urgent,4W-12,primary_nurse,Megan Walsh RN,B101,SENT,URGENT 4W-12 Critical lab: LACT 4.5 mmol/L (HH)
+2026-12-14 12:01:00,A008,MSG0018,R1,urgent,4W-12,,,B202,RESPONSE IGNORED,Badge B202 was never sent this alert
+2026-12-14 12:02:00,A008,MSG0018,R1,urgent,4W-12,charge_nurse,Tom Becker RN,B150,ESCALATED (level 1),URGENT 4W-12 Critical lab: LACT 4.5 mmol/L (HH)
+2026-12-14 12:04:00,A008,MSG0018,R1,urgent,4W-12,unit_manager,Linda Novak,B190,ESCALATED (level 2),URGENT 4W-12 Critical lab: LACT 4.5 mmol/L (HH)
+2026-12-14 12:04:45,A008,MSG0018,R1,urgent,4W-12,,Linda Novak,B190,ACCEPTED,Accepted 285 seconds after first sent
+2026-12-14 12:30:00,A009,MSG0019,R5,normal,4W-12,primary_nurse,Megan Walsh RN,B101,SENT,NORMAL 4W-12 Patient call
+2026-12-14 12:32:00,A009,MSG0019,R5,normal,4W-12,,Megan Walsh RN,B101,ACCEPTED,Accepted 120 seconds after first sent

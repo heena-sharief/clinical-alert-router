@@ -1,0 +1,8 @@
+time,message_id,type,detail
+2026-12-14 09:02:00,MSG0009,No response,A004 was never accepted
+2026-12-14 09:45:00,MSG0011,Location corrected,"Message said 4W-14, census says 5E-07. Routed to 5E-07."
+2026-12-14 10:30:00,MSG0013,Coverage gap,No primary nurse assigned to 4W-15. Moved to next role.
+2026-12-14 11:20:00,MSG0015,Patient discharged,Critical lab: HGB 6.1 g/dL (LL)
+2026-12-14 11:30:00,MSG0016,Unknown patient,Critical lab: K 6.9 mmol/L (HH)
+2026-12-14 11:40:00,MSG0017,Rejected,"PID segment is missing, so the patient is unknown"
+2026-12-14 11:40:00,MSG0005,Duplicate,Same message ID received again. No second alert sent.

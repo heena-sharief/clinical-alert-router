@@ -1,0 +1,12 @@
+unit,bed,role,name,badge
+4W,12,primary_nurse,Megan Walsh RN,B101
+4W,14,primary_nurse,Megan Walsh RN,B101
+4W,*,charge_nurse,Tom Becker RN,B150
+4W,*,unit_manager,Linda Novak,B190
+5E,03,primary_nurse,Kevin Tran RN,B201
+5E,07,primary_nurse,Aisha Rahman RN,B202
+5E,*,charge_nurse,Brian Kowalski RN,B250
+5E,*,unit_manager,Rachel Stein,B290
+*,*,code_team,Code Team Physician,B900
+*,*,code_team,Respiratory Therapy,B901
+*,*,code_team,Code Team Pharmacist,B902

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "R1",
+    "name": "Critical lab",
+    "source": "LAB",
+    "match": {"flags": ["HH", "LL"]},
+    "priority": "urgent",
+    "notify": "primary_nurse",
+    "escalate": ["charge_nurse", "unit_manager"],
+    "escalate_after_seconds": 120
+  },
+  {
+    "id": "R2",
+    "name": "Abnormal lab",
+    "source": "LAB",
+    "match": {"flags": ["H", "L", "A"]},
+    "priority": "normal",
+    "notify": "primary_nurse",
+    "escalate": []
+  },
+  {
+    "id": "R3",
+    "name": "Low SpO2",
+    "source": "MONITOR",
+    "match": {"codes": ["SPO2"], "below": 88},
+    "priority": "urgent",
+    "notify": "primary_nurse",
+    "escalate": ["charge_nurse"],
+    "escalate_after_seconds": 60
+  },
+  {
+    "id": "R4",
+    "name": "Code Blue",
+    "source": "NURSECALL",
+    "match": {"codes": ["CALLTYPE"], "values": ["CODE_BLUE"]},
+    "priority": "critical",
+    "notify": "code_team",
+    "also_notify": ["charge_nurse"],
+    "escalate": []
+  },
+  {
+    "id": "R5",
+    "name": "Patient call",
+    "source": "NURSECALL",
+    "match": {"codes": ["CALLTYPE"], "values": ["PATIENT"]},
+    "priority": "normal",
+    "notify": "primary_nurse",
+    "escalate": ["charge_nurse"],
+    "escalate_after_seconds": 300
+  }
+]
